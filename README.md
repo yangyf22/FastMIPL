@@ -3,7 +3,7 @@
 This is a PyTorch implementation of our paper "Fast Multi-Instance Partial-Label Learning"
 
 ```bibtex
-@inproceedings{yang2024promipl,
+@inproceedings{yang2024fastmipl,
     author = {Yin-Fang Yang and Wei Tang and Min-Ling Zhang},
     title = {Fast Multi-Instance Partial-Label Learning},
     booktitle = {Proceedings of the 39th {AAAI} Conference on Artificial Intelligence},
